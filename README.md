@@ -1,4 +1,8 @@
-## Hi there 👋
+### Hi, I'm Rameshwar 👋
+
+- 🎓 First-year college student (Class of 2030)
+- 💻 Currently learning: Python, C, and Web Development
+- 🚀 Excited to build projects and participate in hackathons
 
 <!--
 **rameshwarkumarjha23/rameshwarkumarjha23** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
